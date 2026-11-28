@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Krishnendu Manna | Developer Portfolio</title>
+  <style>
+    :root { color-scheme: light; --navy: #12345a; --blue: #2563eb; --ink: #1f2937; --muted: #526174; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 16px/1.6 Arial, sans-serif; color: var(--ink); background: #f4f7fb; }
+    header { background: var(--navy); color: white; padding: 54px 22px; }
+    .wrap { width: min(900px, 100% - 36px); margin: auto; }
+    header p { color: #d8e6f7; margin: 8px 0; }
+    h1 { margin: 0; font-size: clamp(2rem, 5vw, 3rem); }
+    nav { margin-top: 22px; display: flex; gap: 18px; flex-wrap: wrap; }
+    nav a, .button { color: white; }
+    a { color: var(--blue); }
+    nav a { text-decoration: none; }
+    main { padding: 24px 0 56px; }
+    section { background: white; border-radius: 12px; padding: 24px; margin: 18px 0; box-shadow: 0 4px 16px #16324f12; }
+    h2 { color: var(--navy); margin-top: 0; }
+    .badges { display: flex; flex-wrap: wrap; gap: 10px; }
+    .badge { background: #e8f0ff; color: #193e70; border-radius: 999px; padding: 6px 12px; }
+    .project { border-left: 4px solid var(--blue); padding: 4px 0 4px 16px; }
+    .button { display: inline-block; background: var(--blue); padding: 9px 14px; border-radius: 8px; text-decoration: none; }
+    footer { text-align: center; color: var(--muted); padding: 20px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>Krishnendu Manna</h1>
+      <p>BCA Cybersecurity Student · K.R. Mangalam University · Class of 2029</p>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Project</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I’m a first-year BCA Cybersecurity student interested in cybersecurity,
+        networking, and technology. I’m building my foundations through coursework
+        and hands-on practice with Linux, Bash, Git, and API tools.
+      </p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills I'm Learning</h2>
+      <div class="badges">
+        <span class="badge">Linux (Kali)</span>
+        <span class="badge">Bash</span>
+        <span class="badge">Git</span>
+        <span class="badge">GitHub</span>
+        <span class="badge">curl</span>
+        <span class="badge">jq</span>
+        <span class="badge">Markdown</span>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Project</h2>
+      <article class="project">
+        <h3>DeveloperPortfolio</h3>
+        <p>
+          A coursework portfolio with Linux system documentation, Bash automation,
+          GitHub API examples, and a cybersecurity learning roadmap.
+        </p>
+        <a class="button" href="https://github.com/Katana-Oracle/DeveloperPortfolio">
+          View on GitHub
+        </a>
+      </article>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p><a href="https://github.com/Katana-Oracle">GitHub profile</a></p>
+      <p><a href="https://www.linkedin.com/in/krishnendu-manna-194723430/">LinkedIn profile</a></p>
+    </section>
+  </main>
+
+  <footer>© 2026 Krishnendu Manna</footer>
+</body>
+</html>
